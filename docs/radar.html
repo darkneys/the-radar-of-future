@@ -624,20 +624,299 @@ document.addEventListener("keydown", ev => {
 
 /* ---------- boot ---------- */
 const newsLoad = Promise.resolve({
- "updated": "2026-12-19T11:33+00:00",
+ "updated": "2026-12-20T11:41+00:00",
  "sources": 19,
  "count": 36,
  "items": [
   {
-   "t": "The Ecomomist: массовая безработица из-за ИИ может стать благом",
-   "url": "https://www.vedomosti.ru/society/news/2026/12/19/1422272-ecomomist-massovaya",
+   "t": "Ирак обсуждает возвращение американских нефтяных компаний на фоне спора с ОПЕК",
+   "url": "https://www.vedomosti.ru/business/news/2026/12/20/1422357-irak-obsuzhdaet-vozvraschenie",
    "desc": "",
+   "src": "Ведомости",
+   "region": "ru",
+   "tags": [
+    "lead"
+   ],
+   "ts": "2026-12-20T11:12+00:00"
+  },
+  {
+   "t": "При пожаре в ресторане в центре Москвы пострадали топ-менеджеры ДОМ.РФ и MR Group",
+   "url": "https://stroygaz.ru/news/official/pri-pozhare-v-restorane-v-tsentre-moskvy-postradali-top-menedzhery-dom-rf-i-mr-group/",
+   "desc": "Во время пожара в ресторане Butler на Патриарших прудах в Москве пострадала заместитель директора службы внешних коммуникаций ДOМ.PФ Наталия Михайлюк-Шугаева и директор по информационной политике и взаимодействию со СМИ…",
+   "src": "Строительная газета",
+   "region": "ru",
+   "tags": [
+    "build"
+   ],
+   "ts": "2026-12-20T11:02+00:00"
+  },
+  {
+   "t": "Уровень газа в ПХГ Европы опустился ниже 56%",
+   "url": "https://www.vedomosti.ru/business/news/2026/12/20/1422352-uroven-gaza",
+   "desc": "",
+   "src": "Ведомости",
+   "region": "ru",
+   "tags": [
+    "lead"
+   ],
+   "ts": "2026-12-20T09:58+00:00"
+  },
+  {
+   "t": "Главное за ночь и утро",
+   "url": "https://t.me/thebell_io/40313",
+   "desc": "НАСТОЯЩИЙ МАТЕРИАЛ (ИНФОРМАЦИЯ) ПРОИЗВЕДЕН И РАСПРОСТРАНЕН ИНОСТРАННЫМ АГЕНТОМ THE BELL ЛИБО КАСАЕТСЯ ДЕЯТЕЛЬНОСТИ ИНОСТРАННОГО АГЕНТА THE BELL. 18+ — ВСУ атаковали Крымский мост, движение по нему остановлено, сообщил…",
+   "src": "The Bell",
+   "region": "ru",
+   "tags": [
+    "fin",
+    "lead"
+   ],
+   "ts": "2026-12-20T08:53+00:00"
+  },
+  {
+   "t": "Россия заняла второе место среди крупнейших импортеров китайских автомобилей",
+   "url": "https://www.vedomosti.ru/business/news/2026/12/20/1422337-rossiya-zanyala-vtoroe",
+   "desc": "",
+   "src": "Ведомости",
+   "region": "ru",
+   "tags": [
+    "lead"
+   ],
+   "ts": "2026-12-20T07:12+00:00"
+  },
+  {
+   "t": "Эксперты подсчитали стоимость вида на Кремль",
+   "url": "https://stroygaz.ru/news/dwelling/eksperty-podschitali-stoimost-vida-na-kreml/",
+   "desc": "За год средняя стоимость недвижимости на элитном рынке Москвы с видом на Кремль выросла на 18% и достигла 1,42 млрд рублей. Об этом «Стройгазете» сообщили в пресс-службе компании Sminex, уточнив, что доля таких объектов…",
+   "src": "Строительная газета",
+   "region": "ru",
+   "tags": [
+    "build"
+   ],
+   "ts": "2026-12-20T07:01+00:00"
+  },
+  {
+   "t": "Городская память: новая архитектура продолжает историю старых районов",
+   "url": "https://stroygaz.ru/publication/projection/gorodskaya-pamyat-novaya-arkhitektura-prodolzhaet-istoriyu-starykh-rayonov/",
+   "desc": "Архитектура, исторические названия, судьбы жителей, привычный масштаб улиц, сложившиеся маршруты и множество других деталей формируют характер места и позволяют ему сохранять свою идентичность, даже когда вокруг…",
+   "src": "Строительная газета",
+   "region": "ru",
+   "tags": [
+    "build"
+   ],
+   "ts": "2026-12-20T07:00+00:00"
+  },
+  {
+   "t": "Минтранс сообщил о проверке конструкций Крымского моста после атаки БПЛА",
+   "url": "https://www.kommersant.ru/doc/9203796",
+   "desc": "Специалисты проводят обследование конструкций Крымского моста после атаки беспилотников. Об этом сообщили в пресс-службе Минтранса России.",
+   "src": "Коммерсантъ",
+   "region": "ru",
+   "tags": [
+    "lead"
+   ],
+   "ts": "2026-12-20T06:52+00:00"
+  },
+  {
+   "t": "The food banks relieving Christmas anxiety",
+   "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+   "desc": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+   "src": "BBC Business",
+   "region": "intl",
+   "tags": [
+    "fin"
+   ],
+   "ts": "2026-12-20T06:47+00:00"
+  },
+  {
+   "t": "Финишная прямая: арктический центр эпоса и искусств в Якутии готов на 92%",
+   "url": "https://stroygaz.ru/publication/infrastructure/finishnaya-pryamaya-arkticheskiy-tsentr-eposa-i-iskusstv-v-yakutii-gotov-na-92/",
+   "desc": "Глава Якутии Айсен Николаев проверил ход работ по строительству Арктического центра эпоса и искусств на берегу озера Сайсары. Готовность многофункционального культурного кластера, объединяющего под одной крышей…",
+   "src": "Строительная газета",
+   "region": "ru",
+   "tags": [
+    "build"
+   ],
+   "ts": "2026-12-20T06:43+00:00"
+  },
+  {
+   "t": "Движение электричек по Крымскому мосту приостановили",
+   "url": "https://www.kommersant.ru/doc/9203760",
+   "desc": "Движение пригородных поездов через Крымский мост было временно приостановлено. Об этом сообщила Южная пригородная пассажирская компания.",
+   "src": "Коммерсантъ",
+   "region": "ru",
+   "tags": [
+    "lead"
+   ],
+   "ts": "2026-12-20T04:30+00:00"
+  },
+  {
+   "t": "ИИ лишит людей работы, но видеоигры предотвратят массовые протесты",
+   "url": "https://www.vedomosti.ru/technology/articles/2026/12/20/1422148-ii-lishit-lyudei",
+   "desc": "Что лидеры технологических гигантов думают о будущем, которое сами же готовят человечеству",
+   "src": "Ведомости",
+   "region": "ru",
+   "tags": [
+    "lead",
+    "it"
+   ],
+   "ts": "2026-12-20T04:22+00:00"
+  },
+  {
+   "t": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+   "desc": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny…",
+   "src": "Bloomberg Markets",
+   "region": "intl",
+   "tags": [
+    "it"
+   ],
+   "ts": "2026-12-20T01:00+00:00"
+  },
+  {
+   "t": "I asked an AI bot to make my phone calls. Here's what happened",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "desc": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "src": "BBC Business",
+   "region": "intl",
+   "tags": [
+    "it"
+   ],
+   "ts": "2026-12-20T00:40+00:00"
+  },
+  {
+   "t": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+   "desc": "Efforts to boost Japan’s tiny listed options market could finally start paying off.",
+   "src": "Bloomberg Markets",
+   "region": "intl",
+   "tags": [
+    "fin"
+   ],
+   "ts": "2026-12-20T00:00+00:00"
+  },
+  {
+   "t": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "desc": "NYC passed a separate ban on December 12.",
+   "src": "TechCrunch",
+   "region": "intl",
+   "tags": [
+    "it",
+    "pm"
+   ],
+   "ts": "2026-12-19T21:26+00:00"
+  },
+  {
+   "t": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "src": "TechCrunch",
+   "region": "intl",
+   "tags": [
+    "it"
+   ],
+   "ts": "2026-12-19T20:43+00:00"
+  },
+  {
+   "t": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "src": "TechCrunch",
+   "region": "intl",
+   "tags": [
+    "it"
+   ],
+   "ts": "2026-12-19T20:05+00:00"
+  },
+  {
+   "t": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+   "desc": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+   "src": "Bloomberg Markets",
+   "region": "intl",
+   "tags": [
+    "it"
+   ],
+   "ts": "2026-12-19T20:00+00:00"
+  },
+  {
+   "t": "Axios: из ведущих ИИ-компаний США ушли около 20 экспертов по безопасности",
+   "url": "https://www.vedomosti.ru/technology/articles/2026/12/19/1422305-iz-ii-kompanii-ushli",
+   "desc": "Увольнения в OpenAI, Anthropic и Google связаны с опасениями, что передовые системы могут выйти из‑под контроля",
    "src": "Ведомости",
    "region": "ru",
    "tags": [
     "it"
    ],
-   "ts": "2026-12-19T11:29+00:00"
+   "ts": "2026-12-19T19:00+00:00"
+  },
+  {
+   "t": "Gensler Sees Office Demand Returning in 2027",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+   "desc": "Gensler Co-CEOs Elizabeth Brink and Jordan Goldstein join Bloomberg This Weekend for C-Suite Saturday to discuss the architecture firm’s 2027 design forecast, highlighting renewed demand for office space and how…",
+   "src": "Bloomberg Markets",
+   "region": "intl",
+   "tags": [
+    "build"
+   ],
+   "ts": "2026-12-19T18:33+00:00"
+  },
+  {
+   "t": "Разведка США считает, что взрывы на сербском заводе Prva Iskra устроило ГРУ — NYT",
+   "url": "https://t.me/thebell_io/40312",
+   "desc": "НАСТОЯЩИЙ МАТЕРИАЛ (ИНФОРМАЦИЯ) ПРОИЗВЕДЕН И РАСПРОСТРАНЕН ИНОСТРАННЫМ АГЕНТОМ THE BELL ЛИБО КАСАЕТСЯ ДЕЯТЕЛЬНОСТИ ИНОСТРАННОГО АГЕНТА THE BELL. 18+ Американская разведка пришла к выводу, что взрывы 12 декабря на заводе…",
+   "src": "The Bell",
+   "region": "ru",
+   "tags": [
+    "fin",
+    "lead"
+   ],
+   "ts": "2026-12-19T18:27+00:00"
+  },
+  {
+   "t": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+   "desc": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as…",
+   "src": "Bloomberg Markets",
+   "region": "intl",
+   "tags": [
+    "fin"
+   ],
+   "ts": "2026-12-19T18:06+00:00"
+  },
+  {
+   "t": "Sofar Sounds Looks to Expand Global Concert Footprint",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
+   "desc": "Sofar Sounds CEO Warren Webster joins Bloomberg This Weekend to discuss how growing demand for in-person experiences is fueling the company’s expansion of intimate concerts, singles events and unconventional music…",
+   "src": "Bloomberg Markets",
+   "region": "intl",
+   "tags": [
+    "fin"
+   ],
+   "ts": "2026-12-19T17:41+00:00"
+  },
+  {
+   "t": "138 человек эвакуировали из сгоревшего ресторана в центре Москвы, 9 человек пострадали",
+   "url": "https://t.me/thebell_io/40311",
+   "desc": "НАСТОЯЩИЙ МАТЕРИАЛ (ИНФОРМАЦИЯ) ПРОИЗВЕДЕН И РАСПРОСТРАНЕН ИНОСТРАННЫМ АГЕНТОМ THE BELL ЛИБО КАСАЕТСЯ ДЕЯТЕЛЬНОСТИ ИНОСТРАННОГО АГЕНТА THE BELL. 18+ Во флигеле особняка архитектора Федора Шехтеля в центре Москвы, где…",
+   "src": "The Bell",
+   "region": "ru",
+   "tags": [
+    "build"
+   ],
+   "ts": "2026-12-19T15:48+00:00"
+  },
+  {
+   "t": "В столице благоустроят территории около 28 транспортных объектов",
+   "url": "https://stroygaz.ru/news/projection/v-stolitse-blagoustroyat-territorii-okolo-28-transportnykh-obektov/",
+   "desc": "В Москве продолжается работа по созданию комфортных пешеходных связей между жилыми кварталами и станциями метро, Московского центрального кольца, Московских центральных диаметров, платформами Московской железной дороги…",
+   "src": "Строительная газета",
+   "region": "ru",
+   "tags": [
+    "build"
+   ],
+   "ts": "2026-12-19T14:14+00:00"
   },
   {
    "t": "Курс доллара. Прогноз на 21–25 декабря // Мнения и прогнозы аналитиков о том, как будет вести себя рубль",
@@ -651,40 +930,6 @@ const newsLoad = Promise.resolve({
    "ts": "2026-12-19T11:13+00:00"
   },
   {
-   "t": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
-   "desc": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak…",
-   "src": "Bloomberg Markets",
-   "region": "intl",
-   "tags": [
-    "fin"
-   ],
-   "ts": "2026-12-19T10:57+00:00"
-  },
-  {
-   "t": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
-   "desc": "Zimbabwe’s CBZ Holdings Ltd., the country’s largest lender, said it had voluntarily given up its South African license, which didn’t allow CBZ to conduct commercial banking activities in the neighboring country.",
-   "src": "Bloomberg Markets",
-   "region": "intl",
-   "tags": [
-    "fin",
-    "lead"
-   ],
-   "ts": "2026-12-19T09:53+00:00"
-  },
-  {
-   "t": "ТАСС: Европа отобрала из хранилищ 40% от закачанных летом объемов газа",
-   "url": "https://www.vedomosti.ru/business/news/2026/12/19/1422263-evropa-otobrala",
-   "desc": "",
-   "src": "Ведомости",
-   "region": "ru",
-   "tags": [
-    "lead"
-   ],
-   "ts": "2026-12-19T09:22+00:00"
-  },
-  {
    "t": "Euroclear обжаловал в Верховном суде взыскание €200 млрд по иску ЦБ",
    "url": "https://www.kommersant.ru/doc/9203535",
    "desc": "Бельгийский депозитарий Euroclear подал кассационную жалобу в Верховный суд России на взыскание около €200 млрд (18,2 трлн руб.) по иску Банка России. Жалоба поступила 18 декабря, следует из картотеки арбитражных дел.",
@@ -696,18 +941,6 @@ const newsLoad = Promise.resolve({
    "ts": "2026-12-19T09:04+00:00"
   },
   {
-   "t": "Главное за ночь и утро",
-   "url": "https://t.me/thebell_io/40308",
-   "desc": "НАСТОЯЩИЙ МАТЕРИАЛ (ИНФОРМАЦИЯ) ПРОИЗВЕДЕН И РАСПРОСТРАНЕН ИНОСТРАННЫМ АГЕНТОМ THE BELL ЛИБО КАСАЕТСЯ ДЕЯТЕЛЬНОСТИ ИНОСТРАННОГО АГЕНТА THE BELL. 18+ — Украинские беспилотники атаковали Ростов-на-Дону и,…",
-   "src": "The Bell",
-   "region": "ru",
-   "tags": [
-    "fin",
-    "lead"
-   ],
-   "ts": "2026-12-19T08:52+00:00"
-  },
-  {
    "t": "Архитектура изнутри: дом Мельникова в Москве вновь принимает посетителей",
    "url": "https://stroygaz.ru/publication/architecture/arkhitektura-iznutri-dom-melnikova-v-moskve-vnov-prinimaet-posetiteley/",
    "desc": "После трех с половиной лет реставрации вновь открылся для посетителей Дом Константина Мельникова в Москве. Один из самых известных памятников советского авангарда вернется к музейной жизни вместе с мемориальными…",
@@ -717,183 +950,6 @@ const newsLoad = Promise.resolve({
     "build"
    ],
    "ts": "2026-12-19T08:44+00:00"
-  },
-  {
-   "t": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
-   "desc": "In the 206 pages of Andy Burnham’s 10-year plan for fixing Britain and bringing growth to every postcode in the land, there was a stark omission: London’s centuries old stock market.",
-   "src": "Bloomberg Markets",
-   "region": "intl",
-   "tags": [
-    "fin"
-   ],
-   "ts": "2026-12-19T08:00+00:00"
-  },
-  {
-   "t": "Правительство продлило действие сниженного норматива продаж бензина на бирже",
-   "url": "https://www.kommersant.ru/doc/9203504",
-   "desc": "Правительство РФ сохранило действующий пониженный норматив обязательной реализации бензина через биржу на уровне 10%. Эта мера будет действовать до 31 марта 2027 года, сообщила пресс-служба правительства.",
-   "src": "Коммерсантъ",
-   "region": "ru",
-   "tags": [
-    "lead"
-   ],
-   "ts": "2026-12-19T07:41+00:00"
-  },
-  {
-   "t": "China’s November Power Use Rises at Second Half’s Fastest Pace",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
-   "desc": "China’s electricity consumption rose 4.3% in November from a year earlier to 872 billion kilowatt-hours, the fastest monthly growth in the second half of the year, according to the National Energy Administration.",
-   "src": "Bloomberg Markets",
-   "region": "intl",
-   "tags": [
-    "build"
-   ],
-   "ts": "2026-12-19T07:40+00:00"
-  },
-  {
-   "t": "Правительство продлило норматив продаж бензина на бирже до 31 марта",
-   "url": "https://www.vedomosti.ru/business/news/2026/12/19/1422254-prodlilo-normativ",
-   "desc": "Источники «Ведомостей» говорили о таком решении",
-   "src": "Ведомости",
-   "region": "ru",
-   "tags": [
-    "lead"
-   ],
-   "ts": "2026-12-19T07:16+00:00"
-  },
-  {
-   "t": "Согласования — ад: пройти пять кругов экспертизы и не потерять рассудок",
-   "url": "https://stroygaz.ru/publication/biznes/soglasovaniya-ad-proyti-pyat-krugov-ekspertizy-i-ne-poteryat-rassudok/",
-   "desc": "Архитектурную концепцию можно согласовать, а затем обнаружить, что она не сходится с расчетами по инфраструктуре, инженерными решениями или требованиями эксплуатации. Изменения нормативной базы и новые правила работы с…",
-   "src": "Строительная газета",
-   "region": "ru",
-   "tags": [
-    "build"
-   ],
-   "ts": "2026-12-19T07:09+00:00"
-  },
-  {
-   "t": "Сколько дефолтов случилось на российском долговом рынке с 14 по 19 декабря",
-   "url": "https://frankmedia.ru/321942",
-   "desc": "Новичками списка стали «Полипласт», ИПС и «Концессии водоснабжения — Саратов» Сообщение Сколько дефолтов случилось на российском долговом рынке с 14 по 19 декабря появилось сначала на Frank Media .",
-   "src": "Frank Media",
-   "region": "ru",
-   "tags": [
-    "fin"
-   ],
-   "ts": "2026-12-19T07:00+00:00"
-  },
-  {
-   "t": "Итоги недели с The Bell",
-   "url": "https://t.me/thebell_io/40307",
-   "desc": "НАСТОЯЩИЙ МАТЕРИАЛ (ИНФОРМАЦИЯ) ПРОИЗВЕДЕН И РАСПРОСТРАНЕН ИНОСТРАННЫМ АГЕНТОМ THE BELL ЛИБО КАСАЕТСЯ ДЕЯТЕЛЬНОСТИ ИНОСТРАННОГО АГЕНТА THE BELL. 18+ Мы начинаем подводить итоги уходящего 2026 года — в этом выпуске…",
-   "src": "The Bell",
-   "region": "ru",
-   "tags": [
-    "fin",
-    "lead"
-   ],
-   "ts": "2026-12-19T06:55+00:00"
-  },
-  {
-   "t": "Минтранс ожидает роста доли беспилотных грузоперевозок до 30%",
-   "url": "https://www.kommersant.ru/doc/9203481",
-   "desc": "В обозримом будущем на беспилотный транспорт будет приходиться 30% грузоперевозок в России, заявил министр транспорта Дмитрий Ядров на заседании Совета по стратегическому развитию и национальным проектам. Стенограмма…",
-   "src": "Коммерсантъ",
-   "region": "ru",
-   "tags": [
-    "consult"
-   ],
-   "ts": "2026-12-19T06:47+00:00"
-  },
-  {
-   "t": "За год на горнолыжных курортах России откроют более 1 тысячи номеров",
-   "url": "https://stroygaz.ru/news/commercial/za-god-na-gornolyzhnykh-kurortakh-rossii-otkroyut-bolee-1-tysyachi-nomerov/",
-   "desc": "В январе-ноябре 2026 года в составе 11 крупнейших горнолыжных курортов России было открыто 900 номеров. Об этом «Стройгазете» сообщили в пресс-службе компании NF GROUP, уточнив, что в целом по итогам года планируется…",
-   "src": "Строительная газета",
-   "region": "ru",
-   "tags": [
-    "build"
-   ],
-   "ts": "2026-12-19T06:43+00:00"
-  },
-  {
-   "t": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-summons-harbin-leadership-over-sick-pig-meat-scandal",
-   "desc": "Chinese authorities summoned the top leadership of northeastern Harbin’s municipal government over the alleged illegal slaughter and sale of sick and dying pigs, according to a regulator’s statement.",
-   "src": "Bloomberg Markets",
-   "region": "intl",
-   "tags": [
-    "lead"
-   ],
-   "ts": "2026-12-19T06:20+00:00"
-  },
-  {
-   "t": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
-   "desc": "China’s Guangdong provincial financial authorities cited Zhuhai Huafa Group Co.’s bond payment arrangements as evidence of the company’s efforts to honor debt obligations amid concerns over its liquidity.",
-   "src": "Bloomberg Markets",
-   "region": "intl",
-   "tags": [
-    "fin"
-   ],
-   "ts": "2026-12-19T06:17+00:00"
-  },
-  {
-   "t": "Благоустройство по минимальной цене: почему правила госзакупок нужно изменить",
-   "url": "https://stroygaz.ru/publication/projection/blagoustroystvo-po-minimalnoy-tsene-pochemu-pravila-goszakupok-nuzhno-izmenit/",
-   "desc": "Низкая стоимость контрактов, некачественные технические задания и отсутствие контроля за производством могут оборачиваться повторными расходами бюджета. Два участника рынка объясняют, почему действующая система закупок…",
-   "src": "Строительная газета",
-   "region": "ru",
-   "tags": [
-    "build"
-   ],
-   "ts": "2026-12-19T05:51+00:00"
-  },
-  {
-   "t": "Новак: Россия экспортирует дизель только при условии профицита",
-   "url": "https://www.kommersant.ru/doc/9203463",
-   "desc": "Россия поставляет за рубеж дизельное топливо по отдельным разрешениям и только при условии его профицита на внутреннем рынке, сообщил «РИА Новостям» вице-премьер РФ Александр Новак. Он отметил, что конкретные объемы…",
-   "src": "Коммерсантъ",
-   "region": "ru",
-   "tags": [
-    "lead"
-   ],
-   "ts": "2026-12-19T05:03+00:00"
-  },
-  {
-   "t": "Шереметьево и Домодедово запланировали повышение сборов с января",
-   "url": "https://www.kommersant.ru/doc/9203457",
-   "desc": "Российским авиакомпаниям планируют повысить основные сборы и тарифы в Шереметьево и подконтрольном ему Домодедово на 6,3–7,8%. Речь идет о платежах, которые не регулирует государство.",
-   "src": "Коммерсантъ",
-   "region": "ru",
-   "tags": [
-    "lead"
-   ],
-   "ts": "2026-12-19T04:39+00:00"
-  },
-  {
-   "t": "Чему нужно учить школьников в эпоху ИИ",
-   "url": "https://www.vedomosti.ru/technology/columns/2026/12/19/1422165-nuzhno-uchit-shkolnikov",
-   "desc": "Нейросети заставляют пересмотреть привычные представления об учебе, самостоятельной работе и роли учителя",
-   "src": "Ведомости",
-   "region": "ru",
-   "tags": [
-    "it"
-   ],
-   "ts": "2026-12-19T04:34+00:00"
-  },
-  {
-   "t": "Apple отказалась от «шпионских функций»: новости, которые вы могли пропустить",
-   "url": "https://www.vedomosti.ru/technology/articles/2026/12/19/1422058-apple-otkazalas",
-   "desc": "Из-за воров стейки на полках заменяют муляжами, Kodak снова выпустит фотопленку",
-   "src": "Ведомости",
-   "region": "ru",
-   "tags": [
-    "it"
-   ],
-   "ts": "2026-12-19T04:08+00:00"
   },
   {
    "t": "Cybersecurity leaders are not alright",
@@ -929,52 +985,6 @@ const newsLoad = Promise.resolve({
     "pm"
    ],
    "ts": "2026-12-18T22:30+00:00"
-  },
-  {
-   "t": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-   "src": "TechCrunch",
-   "region": "intl",
-   "tags": [
-    "it"
-   ],
-   "ts": "2026-12-18T22:19+00:00"
-  },
-  {
-   "t": "Gas bills to rise by £237 a year from January",
-   "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-   "desc": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-   "src": "BBC Business",
-   "region": "intl",
-   "tags": [
-    "build"
-   ],
-   "ts": "2026-12-18T21:26+00:00"
-  },
-  {
-   "t": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "desc": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "src": "TechCrunch",
-   "region": "intl",
-   "tags": [
-    "pm",
-    "it"
-   ],
-   "ts": "2026-12-18T20:48+00:00"
-  },
-  {
-   "t": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-   "desc": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-   "src": "TechCrunch",
-   "region": "intl",
-   "tags": [
-    "fin",
-    "it"
-   ],
-   "ts": "2026-12-18T19:29+00:00"
   },
   {
    "t": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -1019,24 +1029,13 @@ const newsLoad = Promise.resolve({
     "build"
    ],
    "ts": "2026-12-18T11:14+00:00"
-  },
-  {
-   "t": "Vinci acquires Ohla’s Czech arm, targets rail and civil engineering",
-   "url": "https://www.globalconstructionreview.com/vinci-acquires-ohlas-czech-arm-targets-rail-and-civil-engineering/",
-   "desc": "France’s Vinci Construction is set to acquire the Czech Republic subsidiary of Spanish group Ohla for an undisclosed sum. Ohla ŽS employs 1,700 people, generates €550m in annual revenue and… The post Vinci acquires…",
-   "src": "Global Construction Review",
-   "region": "intl",
-   "tags": [
-    "build"
-   ],
-   "ts": "2026-12-18T11:12+00:00"
   }
  ]
 }).catch(() => null);
 Promise.resolve({
- "updated": "19.12.2026 11:33",
- "updated_iso": "2026-12-19",
- "count": 214,
+ "updated": "20.12.2026 11:41",
+ "updated_iso": "2026-12-20",
+ "count": 221,
  "events": [
   {
    "sec": "case",
@@ -1182,6 +1181,37 @@ Promise.resolve({
   },
   {
    "sec": "intern",
+   "title": "Стажировка ПСБ Драйв",
+   "org": "ПАО «Промсвязьбанк»",
+   "country": "Россия",
+   "place": "Москва",
+   "fmt": "",
+   "dates": "",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "Оплачиваемая",
+   "cond": "",
+   "desc": "Стажировка в ПСБ с работой над реальными проектами цифрового банка. Подробности о требованиях и сроках в тексте не указаны.",
+   "url": "https://fut.ru/internship/psbank/psb-drive",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: стажировки",
+   "region": "ru",
+   "tags": [
+    "fin",
+    "it",
+    "pm"
+   ],
+   "funded": 1,
+   "fit": 6,
+   "ai": 1,
+   "rel": 74,
+   "id": "d974466d324541be",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "intern",
    "region": "ru",
    "title": "Стажировка в Яндексе: новый сезон, 3200 мест",
    "org": "Яндекс",
@@ -1321,36 +1351,6 @@ Promise.resolve({
    "rel": 72,
    "id": "0c9dc3ec5fd0836c",
    "first_seen": "2026-12-17"
-  },
-  {
-   "sec": "intern",
-   "title": "Мини-СЕО",
-   "org": "Т-Банк",
-   "country": "Россия",
-   "place": "Москва",
-   "fmt": "Очно, в офисе; полный день",
-   "dates": "",
-   "dl": "31 декабря 2026",
-   "dl_iso": "2026-12-31",
-   "cost": "",
-   "cond": "Студенты с 3 курса и выпускники; указаны лидерская программа и полный день",
-   "desc": "Лидерская программа Т-Банка с работой над реальными бизнес-задачами вместе с руководителями компании. Указанный набор ориентирован на студентов с 3 курса и выпускников.",
-   "url": "https://it.fut.ru/internship/t-bank/mini-seo",
-   "rf": "да",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "FutureToday: IT",
-   "region": "ru",
-   "tags": [
-    "lead",
-    "pm",
-    "fin"
-   ],
-   "fit": 5,
-   "ai": 1,
-   "rel": 72,
-   "id": "7f3e346b2aa644ce",
-   "first_seen": "2026-12-19"
   },
   {
    "region": "intl",
@@ -1554,6 +1554,34 @@ Promise.resolve({
   },
   {
    "sec": "grant",
+   "title": "Gates Cambridge Scholarship 2027–2028 | Fully funded",
+   "org": "Гранты/Стипендии",
+   "country": "Международно",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "6 января 2027",
+   "dl_iso": "2027-01-06",
+   "cost": "",
+   "cond": "",
+   "desc": "🇬🇧 Gates Cambridge Scholarship 2027–2028 | Fully funded Дедлайн: 6 января 2027 года, 23:59 GMT (для программ с открытым приёмом) Страны: все страны, кроме Великобритании Уровень: магистратура, PhD Престижная стипендия Кембриджского университета для кандидатов с выдающимися академическими результатами, лидерским потенциалом и стремлением решать глобальные общественные проблемы. Что покрывают - Полн",
+   "url": "https://t.me/grantscholar/8664",
+   "rf": "проверить",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "Гранты/Стипендии (TG)",
+   "region": "intl",
+   "tags": [
+    "fin",
+    "lead",
+    "it"
+   ],
+   "rel": 64,
+   "id": "4d2d1c96450ed2a9",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "grant",
    "title": "EMILDAI Erasmus Mundus 2027–2029 | Fully funded",
    "org": "Гранты/Стипендии",
    "country": "Международно",
@@ -1719,6 +1747,34 @@ Promise.resolve({
    "rel": 62,
    "id": "6d10f02b9aa54eac",
    "first_seen": "2026-11-20"
+  },
+  {
+   "sec": "intern",
+   "title": "Стажировка в бигтехе Т1",
+   "org": "Т1",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "оплачиваемая",
+   "cond": "",
+   "desc": "стажировка. Раскрой свою суперспособность в ИТ Начни карьеру в бигтехе из любой точки страны. Поможем погрузиться в будущую профессию и прокачать навыки на оплачиваемой стажировке IT, Берут с 3 курса, Онлайн, Стажировка, Гибрид, Гибкий график, Вся Россия, Другое, Москва, Мобильная разработка, Backend-разработка, Дизайн в IT, Управление проектами, По согласованию",
+   "url": "https://it.fut.ru/internship/t1/internship-debut",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: IT",
+   "region": "ru",
+   "tags": [
+    "lead",
+    "pm",
+    "it"
+   ],
+   "rel": 62,
+   "id": "890ebe5ace7218cb",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "intern",
@@ -2140,6 +2196,35 @@ Promise.resolve({
    "first_seen": "2026-12-16"
   },
   {
+   "sec": "school",
+   "title": "Зимняя инженерная школа ИТМО с возможностью поступления в магистратуру без экзаменов",
+   "org": "StudyGrants",
+   "country": "Международно",
+   "place": "",
+   "fmt": "",
+   "dates": "16–19 февраля 2027",
+   "dl": "14 февраля 2027",
+   "dl_iso": "2027-02-14",
+   "cost": "бесплатно",
+   "cond": "",
+   "desc": "Зимняя инженерная школа ИТМО с возможностью поступления в магистратуру без экзаменов Образовательный интенсив посвящён современным инженерным технологиям. Участники познакомятся с основами волоконно-оптической сенсорики, программируемой электроники, оптики и энергетики. Получите знания в патентном деле и узнаете больше об Университете ИТМО. 📍 Где: онлайн, из любого региона + оффлайн-встреча по ито",
+   "url": "https://t.me/studygrants/7749",
+   "rf": "проверить",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "StudyGrants (TG)",
+   "region": "intl",
+   "tags": [
+    "build",
+    "lead",
+    "consult",
+    "it"
+   ],
+   "rel": 56,
+   "id": "ac9321cc937f2b5b",
+   "first_seen": "2026-12-20"
+  },
+  {
    "sec": "grant",
    "title": "World Press Institute Fellowship 2027 | Fully funded",
    "org": "Гранты/Стипендии",
@@ -2166,36 +2251,6 @@ Promise.resolve({
    "rel": 56,
    "id": "50077e4977d5a48a",
    "first_seen": "2026-12-12"
-  },
-  {
-   "sec": "case",
-   "title": "Образовательная программа в Дубае с полным финансированием",
-   "org": "StudyGrants",
-   "country": "Международно",
-   "place": "",
-   "fmt": "",
-   "dates": "1 апреля 2027",
-   "dl": "21 февраля 2027",
-   "dl_iso": "2027-02-21",
-   "cost": "бесплатно",
-   "cond": "",
-   "desc": "Образовательная программа в Дубае с полным финансированием ⚡️ Dubai Business Associates Programme 2027/2028 ⚡️ Престижная международная программа профессионального развития для выпускников вузов и молодых специалистов. Программа сочетает бизнес-образование, стажировки в ведущих компаниях ОАЭ, работу над реальными консалтинговыми проектами и развитие лидерских навыков. 📍 Где: Дубай, ОАЭ. 📅 Когда: с",
-   "url": "https://t.me/studygrants/7698",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "StudyGrants (TG)",
-   "region": "intl",
-   "tags": [
-    "fin",
-    "lead",
-    "consult",
-    "pm",
-    "it"
-   ],
-   "rel": 56,
-   "id": "451af327ac70d203",
-   "first_seen": "2026-12-08"
   },
   {
    "sec": "grant",
@@ -2286,35 +2341,6 @@ Promise.resolve({
   },
   {
    "sec": "grant",
-   "title": "Donghua University Shanghai Government Scholarship 2027 | Fully funded",
-   "org": "Гранты/Стипендии",
-   "country": "Международно",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "15 апреля 2027",
-   "dl_iso": "2027-04-15",
-   "cost": "бесплатно",
-   "cond": "",
-   "desc": "🇨🇳 Donghua University Shanghai Government Scholarship 2027 | Fully funded Дедлайн: 15 апреля 2027 | Страны: все | Уровни: Bachelor / Master’s / PhD Стипендия / программа Shanghai Government Scholarship (SGS) предоставляет иностранным студентам возможность получить высшее образование в Университете Дунхуа в Шанхае. Доступны направления в области инженерии, информационных технологий, экономики, мене",
-   "url": "https://t.me/grantscholar/8621",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "Гранты/Стипендии (TG)",
-   "region": "intl",
-   "tags": [
-    "fin",
-    "build",
-    "lead",
-    "it"
-   ],
-   "rel": 56,
-   "id": "d737fd4fb0a6fe77",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "sec": "grant",
    "title": "Гранты на исследования в сфере международной торговли",
    "org": "Стадика",
    "country": "Международно",
@@ -2402,33 +2428,32 @@ Promise.resolve({
    "first_seen": "2026-11-02"
   },
   {
-   "sec": "intern",
-   "title": "МТС Старт",
-   "org": "МТС",
-   "country": "Россия",
-   "place": "Москва, Санкт-Петербург",
-   "fmt": "Гибкий график",
-   "dates": "Стажировка длительностью до 12 месяцев",
-   "dl": "31 декабря 2026",
-   "dl_iso": "2026-12-31",
-   "cost": "",
-   "cond": "Студенты 1–2 курса, студенты с 3 курса и выпускники; кандидаты без опыта или с небольшим опытом",
-   "desc": "Стажировка в МТС с возможностью попробовать себя в финансах, управлении проектами и других направлениях. Предусмотрен гибкий график.",
-   "url": "https://fut.ru/internship/mts/mts-start",
-   "rf": "да",
+   "sec": "grant",
+   "title": "Champalimaud International Neuroscience Doctoral Programme 2027 | Fully funded",
+   "org": "Гранты/Стипендии",
+   "country": "Международно",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "30 декабря 2026",
+   "dl_iso": "2026-12-30",
+   "cost": "€1 518,13",
+   "cond": "",
+   "desc": "🇵🇹 Champalimaud International Neuroscience Doctoral Programme 2027 | Fully funded Дедлайн: 30 декабря 2026 года | Страны: все страны | Уровень: PhD, до 5,5 года О программе Международная программа докторантуры по нейронаукам от Champalimaud Foundation. Подходит выпускникам биологии, психологии, медицины, математики, физики, инженерии и компьютерных наук. Требуется степень магистра или диплом бакал",
+   "url": "https://t.me/grantscholar/8663",
+   "rf": "проверить",
    "tr": "проверить",
    "ok": 0,
-   "source": "FutureToday: стажировки",
-   "region": "ru",
+   "source": "Гранты/Стипендии (TG)",
+   "region": "intl",
    "tags": [
     "fin",
-    "pm"
+    "build",
+    "it"
    ],
-   "fit": 6,
-   "ai": 1,
    "rel": 54,
-   "id": "0be445edbff95968",
-   "first_seen": "2026-11-20"
+   "id": "62ea250564d5cebb",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "intern",
@@ -2460,6 +2485,35 @@ Promise.resolve({
   },
   {
    "sec": "intern",
+   "title": "МТС Старт",
+   "org": "МТС",
+   "country": "Россия",
+   "place": "Москва, Санкт-Петербург",
+   "fmt": "Гибкий график",
+   "dates": "Стажировка длительностью до 12 месяцев",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "",
+   "cond": "Студенты 1–2 курса, студенты с 3 курса и выпускники; кандидаты без опыта или с небольшим опытом",
+   "desc": "Стажировка в МТС с возможностью попробовать себя в финансах, управлении проектами и других направлениях. Предусмотрен гибкий график.",
+   "url": "https://fut.ru/internship/mts/mts-start",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: стажировки",
+   "region": "ru",
+   "tags": [
+    "fin",
+    "pm"
+   ],
+   "fit": 6,
+   "ai": 1,
+   "rel": 54,
+   "id": "0be445edbff95968",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "sec": "intern",
    "title": "ИТ-город1 — ДИТ Москвы",
    "org": "ДИТ Москвы",
    "country": "Россия",
@@ -2485,35 +2539,6 @@ Promise.resolve({
    "rel": 54,
    "id": "ab7d1695d6ec260e",
    "first_seen": "2026-12-16"
-  },
-  {
-   "sec": "grant",
-   "title": "France Excellence Eiffel Scholarship 2027 | Government scholarship",
-   "org": "Гранты/Стипендии",
-   "country": "Международно",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "6 января 2027",
-   "dl_iso": "2027-01-06",
-   "cost": "€1 200",
-   "cond": "",
-   "desc": "🇫🇷 France Excellence Eiffel Scholarship 2027 | Government scholarship Дедлайн: 6 января 2027 | Страны: иностранные граждане | Уровни: Master’s / PhD Стипендия / программа Eiffel Excellence Scholarship — государственная стипендиальная программа Франции для талантливых иностранных студентов и будущих лидеров. Доступны направления в области инженерии, цифровых технологий, медицины, экономики, права, ",
-   "url": "https://t.me/grantscholar/8620",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "Гранты/Стипендии (TG)",
-   "region": "intl",
-   "tags": [
-    "fin",
-    "build",
-    "lead",
-    "it"
-   ],
-   "rel": 54,
-   "id": "89b5d0647dbe26fb",
-   "first_seen": "2026-12-07"
   },
   {
    "sec": "grant",
@@ -2827,34 +2852,6 @@ Promise.resolve({
    "first_seen": "2026-11-02"
   },
   {
-   "sec": "case",
-   "title": "Кейс - чемпионат  среди студентов программы ТОП-ИТ ПРО прошел в ИнПИТ",
-   "org": "Google Alerts",
-   "country": "Международно",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "",
-   "dl_iso": "",
-   "cost": "",
-   "cond": "",
-   "desc": "Кейс - чемпионат среди студентов программы ТОП-ИТ ПРО прошел в ИнПИТ. Новости СГТУ. 18.12. 2026 16:25. В СГТУ состоялось вручение дипломов выпускникам программы подготовки управленческих кадров. 18.12. 2026 16:10. Кейс ...",
-   "url": "https://www.sstu.ru/news/keys-chempionat-sredi-studentov-programmy-top-it-pro-proshel-v-inpit-.html",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "Google Alert 4",
-   "region": "intl",
-   "tags": [
-    "lead",
-    "consult",
-    "it"
-   ],
-   "rel": 54,
-   "id": "a5e5eef5ec4c502c",
-   "first_seen": "2026-12-19"
-  },
-  {
    "sec": "grant",
    "title": "Стипендии One Young World",
    "org": "One Young World",
@@ -2909,6 +2906,34 @@ Promise.resolve({
    "rel": 53,
    "id": "a6d31eb0680722a3",
    "first_seen": "2026-11-02"
+  },
+  {
+   "sec": "intern",
+   "title": "Школа по информационной безопасности от ВТБ",
+   "org": "ВТБ",
+   "country": "Россия",
+   "place": "Москва",
+   "fmt": "",
+   "dates": "Образовательная программа длится 3 месяца",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "Оплачиваемая",
+   "cond": "Требования к участникам не указаны; предусмотрена возможность попасть в штат ВТБ",
+   "desc": "Оплачиваемая стажировка с трёхмесячной образовательной программой по информационной безопасности. Предусмотрена возможность дальнейшего трудоустройства в ВТБ.",
+   "url": "https://it.fut.ru/internship/vtb/vtb-school-infobez",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: IT",
+   "region": "ru",
+   "tags": [
+    "it"
+   ],
+   "fit": 6,
+   "ai": 1,
+   "rel": 52,
+   "id": "152a53dc9baa6f6b",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "intern",
@@ -3295,34 +3320,6 @@ Promise.resolve({
    "first_seen": "2026-12-17"
   },
   {
-   "sec": "grant",
-   "title": "University of Guelph President’s Scholarship 2027 | CAD 42 500",
-   "org": "Гранты/Стипендии",
-   "country": "Международно",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "8 марта 2027",
-   "dl_iso": "2027-03-08",
-   "cost": "",
-   "cond": "",
-   "desc": "🇨🇦 University of Guelph President’s Scholarship 2027 | CAD 42 500 Дедлайн: 8 марта 2027 | Страны: иностранные студенты | Уровень: Bachelor Стипендия / программа Dr. Franco J. Vaccarino President’s Scholarship — престижная стипендия Университета Гуэлфа для иностранных студентов, поступающих на бакалавриат. Программа ориентирована на кандидатов с выдающимися академическими достижениями, лидерскими к",
-   "url": "https://t.me/grantscholar/8623",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "Гранты/Стипендии (TG)",
-   "region": "intl",
-   "tags": [
-    "fin",
-    "lead",
-    "it"
-   ],
-   "rel": 48,
-   "id": "93328b3e9e59983b",
-   "first_seen": "2026-12-08"
-  },
-  {
    "sec": "other",
    "title": "WAIDE Awards 2027 — Founding Edition",
    "org": "Bustler",
@@ -3405,35 +3402,6 @@ Promise.resolve({
    "rel": 48,
    "id": "8f5951c9e110ba57",
    "first_seen": "2026-11-30"
-  },
-  {
-   "sec": "intern",
-   "title": "IT-Стажировка в Axenix",
-   "org": "Axenix",
-   "country": "Россия",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "11 сентября 2027",
-   "dl_iso": "2027-09-11",
-   "cost": "",
-   "cond": "",
-   "desc": "стажировка. К новым высотам вместе! На стажировке тебя ждут уникальные проекты, экспертная команда, передовой опыт, культура инноваций, обучение и развитие Берут с 3 курса, Берут выпускников, Берут 1-2 курс, Аудит и консалтинг, Юридическая, Финансы, Москва, Гибкий график, Стажировка, Санкт-Петербург, Аналитика, Гибрид, Онлайн",
-   "url": "https://it.fut.ru/internship/axenix/axenix-internship",
-   "rf": "да",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "FutureToday: IT",
-   "region": "ru",
-   "tags": [
-    "fin",
-    "consult",
-    "pm",
-    "it"
-   ],
-   "rel": 48,
-   "id": "5f766d831d1d6c0b",
-   "first_seen": "2026-12-19"
   },
   {
    "sec": "intern",
@@ -3568,35 +3536,6 @@ Promise.resolve({
   },
   {
    "sec": "intern",
-   "title": "Ингостарт",
-   "org": "Ингосстрах",
-   "country": "Россия",
-   "place": "Вся Россия; среди указанных городов — Омск, Нижний Новгород, Санкт-Петербург",
-   "fmt": "В офисе или гибрид; гибкий график",
-   "dates": "",
-   "dl": "",
-   "dl_iso": "",
-   "cost": "Оплачиваемая",
-   "cond": "Берут студентов 1–2 курса и с 3 курса",
-   "desc": "Оплачиваемая стажировка с возможностью получить опыт и развиваться в команде профессионалов. Есть направления, связанные с финансами и управлением проектами.",
-   "url": "https://fut.ru/internship/ingos/ingostart",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "FutureToday: стажировки",
-   "region": "ru",
-   "tags": [
-    "fin",
-    "pm"
-   ],
-   "fit": 7,
-   "ai": 1,
-   "rel": 48,
-   "id": "00bd1912a9720e2f",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "sec": "intern",
    "title": "Стажировка в Axenix",
    "org": "Axenix",
    "country": "Россия",
@@ -3626,33 +3565,32 @@ Promise.resolve({
   },
   {
    "sec": "intern",
-   "title": "Стажировка в аудите Kept",
-   "org": "Kept",
+   "title": "Ингостарт",
+   "org": "Ингосстрах",
    "country": "Россия",
-   "place": "",
-   "fmt": "Гибридный",
+   "place": "Вся Россия; среди указанных городов — Омск, Нижний Новгород, Санкт-Петербург",
+   "fmt": "В офисе или гибрид; гибкий график",
    "dates": "",
-   "dl": "31 декабря 2026",
-   "dl_iso": "2026-12-31",
-   "cost": "Оплачиваемая; зарплата не указана",
-   "cond": "Студенты последних курсов",
-   "desc": "Стажировка в аудите с официальным трудоустройством и гибридным форматом работы. Для студентки 1–2 курса не подходит по указанному требованию к курсу обучения.",
-   "url": "https://fut.ru/internship/kept/kept-audit",
-   "rf": "да",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "Оплачиваемая",
+   "cond": "Берут студентов 1–2 курса и с 3 курса",
+   "desc": "Оплачиваемая стажировка с возможностью получить опыт и развиваться в команде профессионалов. Есть направления, связанные с финансами и управлением проектами.",
+   "url": "https://fut.ru/internship/ingos/ingostart",
+   "rf": "проверить",
    "tr": "проверить",
    "ok": 0,
-   "source": "FutureToday: стажировки",
+   "source": "FutureToday: финансы",
    "region": "ru",
    "tags": [
     "fin",
-    "consult"
+    "pm"
    ],
-   "funded": 1,
-   "fit": 2,
+   "fit": 7,
    "ai": 1,
-   "rel": 46,
-   "id": "5174ce1ce72354da",
-   "first_seen": "2026-12-17"
+   "rel": 48,
+   "id": "00bd1912a9720e2f",
+   "first_seen": "2026-11-20"
   },
   {
    "sec": "intern",
@@ -3681,6 +3619,35 @@ Promise.resolve({
    "rel": 46,
    "id": "c239093c9f1bd0ed",
    "first_seen": "2026-11-20"
+  },
+  {
+   "sec": "intern",
+   "title": "Стажировка в налоговом консалтинге Kept",
+   "org": "Kept",
+   "country": "Россия",
+   "place": "Москва, Россия",
+   "fmt": "Гибрид",
+   "dates": "",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "Оплачиваемая",
+   "cond": "Студенты с 3-го курса и выпускники",
+   "desc": "Оплачиваемая стажировка в налоговом консалтинге с участием в крупных проектах и возможностью профессионального роста.",
+   "url": "https://fut.ru/internship/kept/taxes-kept",
+   "rf": "проверить",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: консалтинг и аудит",
+   "region": "ru",
+   "tags": [
+    "fin",
+    "consult"
+   ],
+   "fit": 4,
+   "ai": 1,
+   "rel": 46,
+   "id": "82126bdc874906c8",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "grant",
@@ -4001,33 +3968,6 @@ Promise.resolve({
    "first_seen": "2026-11-24"
   },
   {
-   "sec": "grant",
-   "title": "Международная олимпиада СПбГУ для студентов и молодых специалистов с преимуществами при поступлении в магистратуру и аспирантуру",
-   "org": "StudyGrants",
-   "country": "Международно",
-   "place": "",
-   "fmt": "",
-   "dates": "10 ноября 2026",
-   "dl": "10 февраля 2027",
-   "dl_iso": "2027-02-10",
-   "cost": "бесплатно",
-   "cond": "",
-   "desc": "Международная олимпиада СПбГУ для студентов и молодых специалистов с преимуществами при поступлении в магистратуру и аспирантуру ⚡️ Petropolitan Science (Re)Search 2026/2027 ⚡️ Санкт-Петербургский государственный университет приглашает принять участие в XI сезоне открытой международной олимпиады. Победители и призёры смогут получить дополнительные баллы при поступлении в СПбГУ и претендовать на по",
-   "url": "https://t.me/studygrants/7696",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "StudyGrants (TG)",
-   "region": "intl",
-   "tags": [
-    "fin",
-    "lead"
-   ],
-   "rel": 44,
-   "id": "34a170abbb11d6bc",
-   "first_seen": "2026-12-07"
-  },
-  {
    "region": "intl",
    "place": "онлайн",
    "fmt": "заочно, можно командой",
@@ -4135,33 +4075,6 @@ Promise.resolve({
    "first_seen": "2026-12-19"
   },
   {
-   "sec": "intern",
-   "title": "Программа развития GoDobry — Мултон Партнерс",
-   "org": "Мултон Партнерс",
-   "country": "Россия",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "1 июня 2027",
-   "dl_iso": "2027-06-01",
-   "cost": "оплачиваемая",
-   "cond": "",
-   "desc": "стажировка. Начни карьеру в крупной компании! Стань частью команды профи, а через год получи возможность перейти на позицию выше на годовой оплачиваемой программе для выпускников Москва, Лидерская программа, Полный день, Гибрид",
-   "url": "https://fut.ru/internship/dobry/godobry",
-   "rf": "да",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "FutureToday: стажировки",
-   "region": "ru",
-   "tags": [
-    "lead",
-    "it"
-   ],
-   "rel": 44,
-   "id": "840c8d97c189eb01",
-   "first_seen": "2026-12-19"
-  },
-  {
    "sec": "grant",
    "title": "Грант 300 000 рублей на реализацию творческого проекта",
    "org": "Стадика",
@@ -4217,6 +4130,62 @@ Promise.resolve({
    "first_seen": "2026-12-09"
   },
   {
+   "sec": "conf",
+   "title": "Конференция Право.ru «Территория роста: правовые решения для недвижимости и строительства»",
+   "org": "ArdExpert",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "22 октября",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "",
+   "cond": "",
+   "desc": "Конференция Право.ru «Территория роста: правовые решения для недвижимости и строительства». Одно неверное решение на старте, и проект убыточен. 22 октября в Москве на конференции Право.ru «Территория роста: правовые решения для недвижимости и строительства» эксперты обсудят, как этого не допустить: от финансирования и КРТ до защиты готового объекта.В программе четыре сессии:Недвижимость...",
+   "url": "https://ardexpert.ru/event/29642",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "ArdExpert: конкурсы",
+   "region": "ru",
+   "tags": [
+    "fin",
+    "build",
+    "it"
+   ],
+   "rel": 44,
+   "id": "d01e7aa4358a5e32",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "intern",
+   "title": "Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Health, Social Impact and More",
+   "org": "Opportunities for Youth",
+   "country": "Международно",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "$25",
+   "cond": "",
+   "desc": "Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Health, Social Impact and More. The Emerson Collective Summer Internship Programme 2027 offers college students an opportunity to gain hands-on professional experience through paid summer placements with Emerson Collective and its established partner organisations. Successful interns will work on ",
+   "url": "https://opportunitiesforyouth.org/2026/12/19/emerson-collective-summer-internship-programme-2027-earn-25-per-hour-working-on-education-climate-health-social-impact-and-more/",
+   "rf": "проверить",
+   "tr": "да",
+   "ok": 0,
+   "source": "Opportunities for Youth",
+   "region": "intl",
+   "tags": [
+    "lead",
+    "pm",
+    "it"
+   ],
+   "rel": 44,
+   "id": "dbcb7f1922db8548",
+   "first_seen": "2026-12-20"
+  },
+  {
    "sec": "grant",
    "title": "Nanyang President’s Graduate Scholarship 2027–2028 | Fully funded",
    "org": "Гранты/Стипендии",
@@ -4242,6 +4211,61 @@ Promise.resolve({
    "rel": 42,
    "id": "44c4a3bddcf832af",
    "first_seen": "2026-12-13"
+  },
+  {
+   "sec": "intern",
+   "title": "Management Trainee — BFT",
+   "org": "BFT",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "",
+   "cond": "",
+   "desc": "стажировка. Твой первый шаг в космос За 18 месяцев ты станешь менеджером в одном из направлений, а мы поможем набрать скорость и создадим условия, чтобы твой потенциал раскрылся на максимум FMCG и ритейл, Берут выпускников, Москва, Другое, В офисе, Лидерская программа, Полный день, Стажировка, Санкт-Петербург",
+   "url": "https://fut.ru/internship/bft/management-trainee",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: стажировки",
+   "region": "ru",
+   "tags": [
+    "lead",
+    "it"
+   ],
+   "rel": 42,
+   "id": "43960795a9892d3b",
+   "first_seen": "2026-11-23"
+  },
+  {
+   "sec": "intern",
+   "title": "Trainee program",
+   "org": "Perfetti Van Melle",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "",
+   "cond": "Условия по курсу обучения не указаны",
+   "desc": "Стажировка в FMCG, позволяющая получить опыт и узнать, как разные отделы вносят вклад в достижение целей бизнеса.",
+   "url": "https://fut.ru/internship/perfetti-van-melle/trainee-program",
+   "rf": "проверить",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: стажировки",
+   "region": "ru",
+   "tags": [
+    "lead"
+   ],
+   "fit": 6,
+   "ai": 1,
+   "rel": 42,
+   "id": "d9279447005914ad",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "intern",
@@ -4283,12 +4307,12 @@ Promise.resolve({
    "dl_iso": "2026-12-31",
    "cost": "",
    "cond": "",
-   "desc": "стажировка. Твой зелёный свет с первого проекта Ты будешь участвовать в аудиторских проектах крупнейших компаний различных отраслей экономики, получать ценный опыт и развивать профессиональные навыки Аудит и консалтинг, Юридическая, Финансы, Санкт-Петербург, Москва, Гибрид, Стажировка, Гибкий график, Аудит, Консалтинг, Берут выпускников, Берут с 3 курса",
+   "desc": "стажировка. Твой зелёный свет с первого проекта Ты будешь участвовать в аудиторских проектах крупнейших компаний различных отраслей экономики, получать ценный опыт и развивать профессиональные навыки Присоединяйся к команде, и ты будешь участвовать в интересных и сложных аудиторских проектах крупнейших компаний различных отраслей экономики, получать ценный опыт от старших коллег и развивать свои п",
    "url": "https://fut.ru/internship/b1/intern-b1",
    "rf": "да",
    "tr": "проверить",
    "ok": 0,
-   "source": "FutureToday: стажировки",
+   "source": "FutureToday: финансы",
    "region": "ru",
    "tags": [
     "fin",
@@ -4297,33 +4321,6 @@ Promise.resolve({
    "rel": 42,
    "id": "7ee99682a69fa49c",
    "first_seen": "2026-11-20"
-  },
-  {
-   "sec": "intern",
-   "title": "Management Trainee — BFT",
-   "org": "BFT",
-   "country": "Россия",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "31 декабря 2026",
-   "dl_iso": "2026-12-31",
-   "cost": "",
-   "cond": "",
-   "desc": "стажировка. Твой первый шаг в космос За 18 месяцев ты станешь менеджером в одном из направлений, а мы поможем набрать скорость и создадим условия, чтобы твой потенциал раскрылся на максимум За 18 месяцев ты станешь менеджером в одном из направлений компании BFT, а мы поможем набрать скорость и создадим условия, чтобы твой потенциал раскрылся на максимум FMCG и ритейл, Берут выпускников, Москва, Др",
-   "url": "https://fut.ru/internship/bft/management-trainee",
-   "rf": "да",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "FutureToday: Москва без опыта",
-   "region": "ru",
-   "tags": [
-    "lead",
-    "it"
-   ],
-   "rel": 42,
-   "id": "43960795a9892d3b",
-   "first_seen": "2026-11-23"
   },
   {
    "sec": "intern",
@@ -4351,6 +4348,62 @@ Promise.resolve({
    "rel": 42,
    "id": "b4a4fc6e534966a8",
    "first_seen": "2026-11-23"
+  },
+  {
+   "sec": "intern",
+   "title": "Стажировка в Солар",
+   "org": "Solar",
+   "country": "Россия",
+   "place": "Москва",
+   "fmt": "Гибридный формат; график гибкий",
+   "dates": "",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "",
+   "cond": "Требования к участникам не указаны; направление — кибербезопасность",
+   "desc": "Стажировка Solar Start с практической работой над IT-проектами и поддержкой наставника. Может подойти для знакомства с кибербезопасностью и получения опыта.",
+   "url": "https://it.fut.ru/internship/solar/internship-solar",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: IT",
+   "region": "ru",
+   "tags": [
+    "it"
+   ],
+   "fit": 6,
+   "ai": 1,
+   "rel": 42,
+   "id": "2376627cf820baa9",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "intern",
+   "title": "Стажировка в MAGNIT TECH",
+   "org": "Магнит / MAGNIT TECH",
+   "country": "Россия",
+   "place": "",
+   "fmt": "Гибрид",
+   "dates": "",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "",
+   "cond": "",
+   "desc": "Стажировка по разработке цифровых решений — от каталога и интернет-магазина до программы лояльности. Может быть полезна для старта в IT.",
+   "url": "https://it.fut.ru/internship/magnit/magnit-tech",
+   "rf": "проверить",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: IT",
+   "region": "ru",
+   "tags": [
+    "it"
+   ],
+   "fit": 6,
+   "ai": 1,
+   "rel": 42,
+   "id": "5cdb180f76bbcaa0",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "school",
@@ -4596,33 +4649,6 @@ Promise.resolve({
    "first_seen": "2026-11-02"
   },
   {
-   "sec": "case",
-   "title": "В Волгограде подвели итоги конкурса «Кубок корпоративного здоровья –  2026",
-   "org": "Google Alerts",
-   "country": "Международно",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "",
-   "dl_iso": "",
-   "cost": "",
-   "cond": "",
-   "desc": "В Волгограде подвели итоги конкурса «Кубок корпоративного здоровья – 2026. ... Кубок корпоративного здоровья – 2026 ». Мероприятие проходит с 2022 года по ... кейс ‑ чемпионат по программированию. Куда сходить в Волгограде.",
-   "url": "https://rodgor-vlg.ru/v-volgograde-podveli-itogi-konkursa-kubok-korporativnogo-zdorovja-2026.html",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "Google Alert 4",
-   "region": "intl",
-   "tags": [
-    "consult",
-    "it"
-   ],
-   "rel": 42,
-   "id": "719da754df7fc85e",
-   "first_seen": "2026-12-19"
-  },
-  {
    "sec": "intern",
    "title": "Т2 ищет стажера по направлению трудовое право",
    "org": "МГУ",
@@ -4784,6 +4810,33 @@ Promise.resolve({
    "rel": 40,
    "id": "20c2bb56fdd071bf",
    "first_seen": "2026-12-19"
+  },
+  {
+   "sec": "intern",
+   "title": "Jewish Healthcare Foundation (JHF) Summer Internship Program 2027: Paid Graduate Internship in Pittsburgh, USA",
+   "org": "Opportunities for Youth",
+   "country": "Международно",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "оплачиваемая",
+   "cond": "",
+   "desc": "Jewish Healthcare Foundation (JHF) Summer Internship Program 2027: Paid Graduate Internship in Pittsburgh, USA. The Jewish Healthcare Foundation (JHF) Summer Internship Program 2027 offers graduate students an opportunity to gain practical experience in healthcare innovation, public health, programme management, and policy while contributing to projects designed to improve healthcare systems and c",
+   "url": "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa/",
+   "rf": "проверить",
+   "tr": "да",
+   "ok": 0,
+   "source": "Opportunities for Youth",
+   "region": "intl",
+   "tags": [
+    "lead",
+    "pm"
+   ],
+   "rel": 40,
+   "id": "0c69fa95c138796e",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "intern",
@@ -5158,6 +5211,34 @@ Promise.resolve({
   },
   {
    "sec": "intern",
+   "title": "Менеджер ПБО на обучении",
+   "org": "Вкусно — и точка",
+   "country": "Россия",
+   "place": "Санкт-Петербург, Москва",
+   "fmt": "Гибкий график",
+   "dates": "Программа длится 4 месяца",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "",
+   "cond": "",
+   "desc": "Программа ускоренного карьерного роста: обучение с перспективой стать менеджером предприятия за четыре месяца. В описании отмечен фокус на клиентском менеджменте и лидерстве.",
+   "url": "https://fut.ru/internship/vkusno-i-tochka/managers-i-tochka",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: стажировки",
+   "region": "ru",
+   "tags": [
+    "lead"
+   ],
+   "fit": 4,
+   "ai": 1,
+   "rel": 34,
+   "id": "7c6302fa34c854f3",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "intern",
    "title": "Стажировка в Департаменте аудиторских услуг ДРТ",
    "org": "ДРТ",
    "country": "Россия",
@@ -5173,7 +5254,7 @@ Promise.resolve({
    "rf": "проверить",
    "tr": "проверить",
    "ok": 0,
-   "source": "FutureToday: стажировки",
+   "source": "FutureToday: Москва без опыта",
    "region": "ru",
    "tags": [
     "fin"
@@ -5263,34 +5344,6 @@ Promise.resolve({
    "rel": 32,
    "id": "cb981659d51ff3a1",
    "first_seen": "2026-11-02"
-  },
-  {
-   "sec": "intern",
-   "title": "Стажировка в Data Science",
-   "org": "Авито",
-   "country": "Россия",
-   "place": "Москва, онлайн",
-   "fmt": "Гибридный формат; также указано онлайн",
-   "dates": "6 месяцев",
-   "dl": "1 февраля 2027",
-   "dl_iso": "2027-02-01",
-   "cost": "",
-   "cond": "Студенты с 3 курса и выпускники; направление Data Science",
-   "desc": "Шестимесячная стажировка, посвящённая анализу данных и работе с продуктом Авито. Указанный набор ориентирован на студентов с 3 курса и выпускников.",
-   "url": "https://it.fut.ru/internship/avito/datascience-internship",
-   "rf": "да",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "FutureToday: IT",
-   "region": "ru",
-   "tags": [
-    "it"
-   ],
-   "fit": 5,
-   "ai": 1,
-   "rel": 32,
-   "id": "7585095f1f6c204a",
-   "first_seen": "2026-12-19"
   },
   {
    "sec": "grant",
@@ -5561,6 +5614,114 @@ Promise.resolve({
    "first_seen": "2026-11-28"
   },
   {
+   "sec": "conf",
+   "title": "​Прямая трансляция VII Международного форума «Умный город»",
+   "org": "ArdExpert",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "21 декабря 2026",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "",
+   "cond": "",
+   "desc": "​Прямая трансляция VII Международного форума «Умный город». Прямая трансляция VII Международного форума «Умный город»: сессии, награждение городов-лидеров и лауреатов Национальной премииVII Международный форум по развитию и цифровой трансформации городов «Умный город» пройдет 21 декабря 2026 года в Цифровом деловом пространстве Москвы. Прямая трансляция о...",
+   "url": "https://ardexpert.ru/article/29944",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "ArdExpert: конкурсы",
+   "region": "ru",
+   "tags": [
+    "lead",
+    "it"
+   ],
+   "rel": 32,
+   "id": "7c0b502411912e3f",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "conf",
+   "title": "Приём заявок на Национальную премию и форум «Умный город»",
+   "org": "ArdExpert",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "21 декабря 2026",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "",
+   "cond": "",
+   "desc": "Приём заявок на Национальную премию и форум «Умный город». Стартовал приём заявок на Национальную премию и форум «Умный город»VII Международный форум по развитию и цифровой трансформации городов «Умный город» и финал IV Национальной премии за вклад в развитие цифровизации городского хозяйства «Умный город» пройдут 21 декабря 2026 года в Цифровом деловом...",
+   "url": "https://ardexpert.ru/event/29817",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "ArdExpert: конкурсы",
+   "region": "ru",
+   "tags": [
+    "lead",
+    "it"
+   ],
+   "rel": 32,
+   "id": "f5d4fe83506c0ed9",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "other",
+   "title": "Юбилейный X конкурс Программы «Лучшее для России. Развитие регионов»",
+   "org": "ArdExpert",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "",
+   "cond": "",
+   "desc": "Юбилейный X конкурс Программы «Лучшее для России. Развитие регионов». Точки роста: инвестиции, городская среда и цифровизация станут ключевыми темами пленарной дискуссии лауреатов Программы «Лучшее для России. Развитие регионов»Развитие российских регионов сегодня определяется несколькими основными направлениями: привлечением инвестиций в проекты вне мегаполисов, ф...",
+   "url": "https://ardexpert.ru/event/29802",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "ArdExpert: конкурсы",
+   "region": "ru",
+   "tags": [
+    "fin",
+    "it"
+   ],
+   "rel": 32,
+   "id": "a3a606b8565c8cc2",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "other",
+   "title": "VI Международная независимая премия TANU Design Award.",
+   "org": "ArdExpert",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "",
+   "cond": "",
+   "desc": "VI Международная независимая премия TANU Design Award.. ГЛАВНОЕ ПРОФЕССИОНАЛЬНОЕ СОБЫТИЕ ЦЕНТРАЛЬНОЙ АЗИИ - для архитекторов, дизайнеров интерьера, девелоперов, производителей, поставщиков и лидеров креативной индустрии.В 2026 году тема премии LOCAL TO GLOBAL. DESIGN LEGACY. Она подчёркивает важную идею: именно локальный контекст, национальные традици...",
+   "url": "https://ardexpert.ru/event/29497",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "ArdExpert: конкурсы",
+   "region": "ru",
+   "tags": [
+    "build",
+    "lead"
+   ],
+   "rel": 32,
+   "id": "0329bfa8debcfd07",
+   "first_seen": "2026-12-20"
+  },
+  {
    "sec": "intern",
    "title": "WTO Internship Programme",
    "org": "Всемирная торговая организация (WTO)",
@@ -5697,32 +5858,6 @@ Promise.resolve({
   },
   {
    "sec": "intern",
-   "title": "Профстарт — Норникель",
-   "org": "Норникель",
-   "country": "Россия",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "31 декабря 2026",
-   "dl_iso": "2026-12-31",
-   "cost": "",
-   "cond": "",
-   "desc": "стажировка. Твой маршрут в будущее Попробуй свои силы на производстве, найди себя в профессии, ускорь карьерный рост, получи финансовую независимость и увидь другую Арктику! Берут с 3 курса, Берут выпускников, Промышленное производство, Стажировка, Вся Россия, Другое",
-   "url": "https://fut.ru/internship/nornickel/profstart",
-   "rf": "да",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "FutureToday: стажировки",
-   "region": "ru",
-   "tags": [
-    "fin"
-   ],
-   "rel": 30,
-   "id": "333eddd4faa77097",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "sec": "intern",
    "title": "Единичные открытые стажировки — Авито",
    "org": "Авито",
    "country": "Россия",
@@ -5816,7 +5951,7 @@ Promise.resolve({
    "rf": "проверить",
    "tr": "проверить",
    "ok": 0,
-   "source": "FutureToday: Москва без опыта",
+   "source": "FutureToday: стажировки",
    "region": "ru",
    "tags": [
     "it"
@@ -5880,56 +6015,56 @@ Promise.resolve({
    "first_seen": "2026-11-02"
   },
   {
-   "sec": "case",
-   "title": "Всероссийский  кейс - чемпионате  «Физтех.Решение»",
+   "sec": "conf",
+   "title": "Вопросы эндокринологии обсудили на форуме «МЕДиалог: Глюкоза»",
    "org": "Google Alerts",
    "country": "Международно",
    "place": "",
    "fmt": "",
-   "dates": "20 декабря",
+   "dates": "19 декабря  2026",
    "dl": "",
    "dl_iso": "",
    "cost": "",
    "cond": "",
-   "desc": "Всероссийский кейс - чемпионате «Физтех.Решение». Всероссийский кейс - чемпионате «Физтех.Решение». 20 декабря. Московский ... 2026 г. в Физтех.Клубе (г. Долгопрудный, ул. Первомайская, д. ЗА);",
-   "url": "https://www.herzen.spb.ru/news-events/events-partners/74732/",
+   "desc": "Вопросы эндокринологии обсудили на форуме «МЕДиалог: Глюкоза». Вопросы эндокринологии обсудили на форуме «МЕДиалог: Глюкоза». Теги: #Сеченовский_Образование. 19 декабря 2026 .",
+   "url": "https://www.sechenov.ru/news/news/voprosy-endokrinologii-obsudili-na-forume-medialog-glyukoza/",
    "rf": "проверить",
    "tr": "проверить",
    "ok": 0,
    "source": "Google Alert 4",
    "region": "intl",
    "tags": [
-    "consult"
+    "lead"
    ],
    "rel": 30,
-   "id": "bcec099d0a82a2ae",
-   "first_seen": "2026-12-19"
+   "id": "e019fa52a1553b9c",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "case",
-   "title": "«Тепло на набережной»: идеи для бизнеса - Официальный сайт телеканала «KÓKSHE»",
+   "title": "НИУ «МЭИ» | MPEI в мессенджере MAX",
    "org": "Google Alerts",
    "country": "Международно",
    "place": "",
    "fmt": "",
-   "dates": "",
+   "dates": "18 декабря  2026",
    "dl": "",
    "dl_iso": "",
    "cost": "",
    "cond": "",
-   "desc": "«Тепло на набережной»: идеи для бизнеса - Официальный сайт телеканала «KÓKSHE». РЗК: В этом году на участие в кейс - чемпионате заявки подали 15 команд. ... 18.12. 2026 18:57 · Служба без права на ошибку. 18.12. 2026 18:57 · Ярмарка ...",
-   "url": "https://kokshetv.kz/ru/news/42261",
+   "desc": "НИУ «МЭИ» | MPEI в мессенджере MAX. НИУ «МЭИ» | MPEI · @mpeiuniversity. 18 декабря 2026 , 14:31. Завершился XIV Международный инженерный чемпионат CASE-IN! Финал чемпионата прошёл на ...",
+   "url": "https://max.ru/mpeiuniversity/AaKI7Cm2V6k",
    "rf": "проверить",
    "tr": "проверить",
    "ok": 0,
    "source": "Google Alert 4",
    "region": "intl",
    "tags": [
-    "consult"
+    "build"
    ],
    "rel": 30,
-   "id": "bc73ada8ff50b6ae",
-   "first_seen": "2026-12-19"
+   "id": "ef30746365376dfe",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "conf",
@@ -6033,6 +6168,32 @@ Promise.resolve({
    "rel": 28,
    "id": "3b079d3f9d79ebb4",
    "first_seen": "2026-12-19"
+  },
+  {
+   "sec": "intern",
+   "title": "Думаете о карьере в IT, но не знаете, куда двигаться?",
+   "org": "Гранты/Стипендии",
+   "country": "Международно",
+   "place": "",
+   "fmt": "",
+   "dates": "23 декабря",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "бесплатно",
+   "cond": "",
+   "desc": "Думаете о карьере в IT, но не знаете, куда двигаться? Сначала кажется, что вариантов слишком много, а потом что все направления уже переполнены. Что действительно нужно новичкам в 2027 году, понять трудно. Команда Хекслета изучили вакансии, стажировки и зарплатные отчёты конца 2026 года и выбрали 6 направлений, где реально найти работу. На бесплатном вебинаре расскажут: → какие направления берут н",
+   "url": "https://t.me/grantscholar/8666",
+   "rf": "проверить",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "Гранты/Стипендии (TG)",
+   "region": "intl",
+   "tags": [
+    "it"
+   ],
+   "rel": 28,
+   "id": "425a552e08c1fe2c",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "grant",
@@ -6218,32 +6379,6 @@ Promise.resolve({
    "rel": 24,
    "id": "2ef908af80f60d40",
    "first_seen": "2026-11-09"
-  },
-  {
-   "sec": "intern",
-   "title": "Импульс — YADRO",
-   "org": "YADRO",
-   "country": "Россия",
-   "place": "",
-   "fmt": "",
-   "dates": "",
-   "dl": "7 мая 2027",
-   "dl_iso": "2027-05-07",
-   "cost": "",
-   "cond": "",
-   "desc": "стажировка. Это твой Импульс На протяжении 2,5 месяцев стажировки тебя ждет уникальный опыт в технологической компании, где ты будешь развиваться в одном из 30+ направлений Промышленное производство, Телеком, Юридическая, Кибербезопасность, Берут 1-2 курс, Берут с 3 курса",
-   "url": "https://it.fut.ru/internship/yadro/impulse",
-   "rf": "да",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "FutureToday: IT",
-   "region": "ru",
-   "tags": [
-    "it"
-   ],
-   "rel": 24,
-   "id": "c639cfa8f2d66cac",
-   "first_seen": "2026-12-19"
   },
   {
    "sec": "other",
@@ -6455,6 +6590,58 @@ Promise.resolve({
    "first_seen": "2026-12-16"
   },
   {
+   "sec": "other",
+   "title": "Прием конкурсных заявок конкурса «Малоэтажный Стандарт 26/27. Цифровая трансформация» продлен до 15-го февраля 2027 года!",
+   "org": "ArdExpert",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "",
+   "cond": "",
+   "desc": "Прием конкурсных заявок конкурса «Малоэтажный Стандарт 26/27. Цифровая трансформация» продлен до 15-го февраля 2027 года!. Уважаемые участники конкурса «Малоэтажный Стандарт 26/27. Цифровая трансформация»!По просьбе учащихся вузов, которые заканчивают сессию и работу над проектами после новогодних праздников, организационный комитет конкурса принял решение продлить прием конкурсных заявок до 15-го",
+   "url": "https://ardexpert.ru/article/29943",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "ArdExpert: конкурсы",
+   "region": "ru",
+   "tags": [
+    "it"
+   ],
+   "rel": 20,
+   "id": "d09830befe6979ce",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "sec": "grant",
+   "title": "The Ford Family Foundation Visual Arts Funding 2026–2027: Grants, Fellowships and Artist Support Opportunities Worth Up to $50,000 in Oregon",
+   "org": "Opportunities for Youth",
+   "country": "Международно",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "",
+   "dl_iso": "",
+   "cost": "$50,000",
+   "cond": "",
+   "desc": "The Ford Family Foundation Visual Arts Funding 2026–2027: Grants, Fellowships and Artist Support Opportunities Worth Up to $50,000 in Oregon, USA. Are you a visual artist looking for financial support, professional development opportunities, and recognition for your artistic work? Are you interested in expanding your creative practice, exhibiting your artwork, participating in artist residencies, ",
+   "url": "https://opportunitiesforyouth.org/2026/12/18/the-ford-family-foundation-visual-arts-funding-2026-2027-grants-fellowships-and-artist-support-opportunities-worth-up-to-50000-in-oregon-usa/",
+   "rf": "проверить",
+   "tr": "да",
+   "ok": 0,
+   "source": "Opportunities for Youth",
+   "region": "intl",
+   "tags": [
+    "fin"
+   ],
+   "rel": 20,
+   "id": "d0ad84f4fd0d6d42",
+   "first_seen": "2026-12-20"
+  },
+  {
    "sec": "grant",
    "title": "Coasted Code STEM Educators Fellowship 2027",
    "org": "Opportunity Desk",
@@ -6529,6 +6716,30 @@ Promise.resolve({
    "rel": 18,
    "id": "d5bd8c85db9afb11",
    "first_seen": "2026-12-19"
+  },
+  {
+   "sec": "intern",
+   "title": "PRO Стажировки в «Логике Молока» — Логика Молока",
+   "org": "Логика Молока",
+   "country": "Россия",
+   "place": "",
+   "fmt": "",
+   "dates": "",
+   "dl": "31 декабря 2026",
+   "dl_iso": "2026-12-31",
+   "cost": "",
+   "cond": "",
+   "desc": "стажировка. Сделай свой ход в мире настоящего производства Лучший старт для твоей карьеры с гибким графиком на одном из лучших заводов страны! FMCG и ритейл, Берут с 3 курса, Стажировка, Красноярск, Гибкий график, В офисе, Закупки",
+   "url": "https://fut.ru/internship/logika-moloka/pro-stazhirovki-v-logike-moloka",
+   "rf": "да",
+   "tr": "проверить",
+   "ok": 0,
+   "source": "FutureToday: стажировки",
+   "region": "ru",
+   "tags": [],
+   "rel": 18,
+   "id": "991cd2a1fa32a0e6",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "grant",
@@ -6633,28 +6844,28 @@ Promise.resolve({
    "first_seen": "2026-11-02"
   },
   {
-   "sec": "case",
-   "title": "АЛРОСА представила производственные задачи студентам на чемпионате CASE-IN",
-   "org": "Google Alerts",
+   "sec": "grant",
+   "title": "Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,400 Monthly Stipend",
+   "org": "Opportunities for Youth",
    "country": "Международно",
    "place": "",
    "fmt": "",
    "dates": "",
    "dl": "",
    "dl_iso": "",
-   "cost": "",
+   "cost": "€1,400",
    "cond": "",
-   "desc": "АЛРОСА представила производственные задачи студентам на чемпионате CASE-IN. АЛРОСА представила производственные задачи студентам на чемпионате CASE-IN ... 17.12. 2026 , 18:31. Все материалы →. Мы в соцсетях. О телеканале.",
-   "url": "https://almaz-media.tv/syuzhetyi/mirnyy/30308-alrosa-predstavila-proizvodstvennye-zadachi-studentam-na-chempionate-case-in.html",
+   "desc": "Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,400 Monthly Stipend. The Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement (Human Response) is now accepting applications for its 2027–2029 edition. This international master’s programme, funded by the European Union, offers an excellent opportunity for g",
+   "url": "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/",
    "rf": "проверить",
-   "tr": "проверить",
+   "tr": "да",
    "ok": 0,
-   "source": "Google Alert 4",
+   "source": "Opportunities for Youth",
    "region": "intl",
    "tags": [],
    "rel": 18,
-   "id": "190680829e868838",
-   "first_seen": "2026-12-19"
+   "id": "16d0f8b3ab5b7e2a",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "grant",
@@ -6786,78 +6997,56 @@ Promise.resolve({
    "first_seen": "2026-12-13"
   },
   {
-   "sec": "intern",
-   "title": "Стажировка в Автомобильной Компании — Автомобильная Компания",
-   "org": "Автомобильная Компания",
-   "country": "Россия",
+   "sec": "school",
+   "title": "Программа для школьников в США",
+   "org": "EduTraveler",
+   "country": "Международно",
    "place": "",
    "fmt": "",
-   "dates": "",
-   "dl": "",
-   "dl_iso": "",
+   "dates": "26 Августа 2010",
+   "dl": "31 декабря",
+   "dl_iso": "2026-12-31",
    "cost": "",
    "cond": "",
-   "desc": "стажировка. Время показать свои таланты! В ходе стажировки ты сможешь проявить себя, поучаствовать в международных проектах и приобрести практические навыки в сфере автомобильного маркетинга и брендинге Берут выпускников, Берут с 3 курса, Маркетинг и PR, Москва, Стажировка, Продажи",
-   "url": "https://fut.ru/internship/auto-brand/auto-intern",
-   "rf": "да",
+   "desc": "Программа для школьников в США 🇺🇸 Если тебе ближайшим летом будет 15-17 лет, то ты можешь податься на программу Camp Rising Program. Программа лагеря нацелена на то, чтобы молодые ребята получили международный опыт, познакомились с единомышленниками. Покрытие: - есть полное и частичное покрытие расходов Требования: - быть рожденным в период 26 Августа 2010 по 26 июня 2012 - свободный английский Ну",
+   "url": "https://t.me/edu_traveler/2456",
+   "rf": "проверить",
    "tr": "проверить",
    "ok": 0,
-   "source": "FutureToday: стажировки",
-   "region": "ru",
-   "tags": [],
-   "rel": 8,
-   "id": "e3940a82ec5d5f19",
-   "first_seen": "2026-12-19"
+   "source": "EduTraveler (TG)",
+   "region": "intl",
+   "tags": [
+    "it"
+   ],
+   "rel": 0,
+   "id": "4eb215ece65e90db",
+   "first_seen": "2026-12-20"
   },
   {
    "sec": "school",
-   "title": "Более 370 научных докладов прозвучало на Всероссийской Сеченовской конференции ...",
-   "org": "Google Alerts",
+   "title": "Школьников бесплатно подготовят к ВсОШ",
+   "org": "StudyGrants",
    "country": "Международно",
    "place": "",
    "fmt": "",
-   "dates": "18 декабря  2026",
+   "dates": "4 января",
    "dl": "",
    "dl_iso": "",
-   "cost": "",
+   "cost": "бесплатно",
    "cond": "",
-   "desc": "Более 370 научных докладов прозвучало на Всероссийской Сеченовской конференции .... Более 370 научных докладов прозвучало на Всероссийской Сеченовской конференции школьников. Теги: #Сеченовский_Образование. 18 декабря 2026 .",
-   "url": "https://www.sechenov.ru/news/news/bolee-370-nauchnykh-dokladov-prozvuchalo-na-vserossiyskoy-sechenovskoy-konferentsii-shkolnikov/",
+   "desc": "Школьников бесплатно подготовят к ВсОШ Т-Образование запускает сборы для школьников 7—11-х классов сразу по пяти направлениям: математике, информатике, физике, искусственному интеллекту и информационной безопасности. Авторы ВсОШ помогут разобрать задания прошлых олимпиад и дадут практические советы. Также участников ждут консультации и очные тренировочные туры в разных городах России. Обсуждать за",
+   "url": "https://t.me/studygrants/7748",
    "rf": "проверить",
    "tr": "проверить",
    "ok": 0,
-   "source": "Google Alert 4",
-   "region": "intl",
-   "tags": [],
-   "rel": 0,
-   "id": "616c429584aebff9",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "sec": "case",
-   "title": "При поддержке ЕВРАЗа прошел  чемпионат  по технологическим кейсам среди ...",
-   "org": "Google Alerts",
-   "country": "Международно",
-   "place": "",
-   "fmt": "",
-   "dates": "18 декабря  2026",
-   "dl": "",
-   "dl_iso": "",
-   "cost": "",
-   "cond": "",
-   "desc": "При поддержке ЕВРАЗа прошел чемпионат по технологическим кейсам среди .... ... чемпионат по технологическим кейсам среди школьников Урала и Сибири - Комментарии к новостям. Евраз , подготовка кадров | 18 декабря 2026 г. | 17:06 ...",
-   "url": "https://www.metalinfo.ru/ru/news/comments190986.html",
-   "rf": "проверить",
-   "tr": "проверить",
-   "ok": 0,
-   "source": "Google Alert 4",
+   "source": "StudyGrants (TG)",
    "region": "intl",
    "tags": [
-    "consult"
+    "it"
    ],
    "rel": 0,
-   "id": "7f6811616903926d",
-   "first_seen": "2026-12-19"
+   "id": "71d9e6236e1ee47f",
+   "first_seen": "2026-12-20"
   }
  ]
 }).then(async data => {
